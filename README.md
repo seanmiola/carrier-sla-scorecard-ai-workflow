@@ -17,3 +17,10 @@ Manual carrier scorecards and line-by-line delivery audits delay SLA credit reco
 ## Tools Used
 * **T-SQL / Azure SQL Database** (KPI aggregations, `CASE` conditional metrics, `DATEDIFF` transit variance)
 * **Anthropic Claude** (Structured prompt engineering & source-verified dispute summarization)
+## Sample Query Output
+ShipmentID	CarrierName	ServiceLevel	DestZip	ShipDate	PromisedDeliveryDate	ActualDeliveryDate	DaysLate	ClaimAmount
+SHP-1002	FastParcel Express	2-Day Air	75201	2026-11-02	2026-11-04	2026-11-06	2	58.00
+SHP-1004	FastParcel Express	2-Day Air	75201	2026-11-04	2026-11-06	2026-11-09	3	61.25
+SHP-1012	FastParcel Express	2-Day Air	75201	2026-11-05	2026-11-07	2026-11-09	2	59.50
+SHP-1006	MetroFreight LTL	Standard LTL	60601	2026-11-03	2026-11-06	2026-11-08	2	325.00
+SHP-1010	RegionalDirect	Next Day Ground	33602	2026-11-04	2026-11-05	2026-11-07	2	16.00
